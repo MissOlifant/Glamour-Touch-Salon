@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking - Glamour Touch Salon</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <nav>
+      <h1 class="logo">Glamour Touch</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="booking.html" class="active">Booking</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      
+    </nav>
+  </header>
+
+  <!-- BOOKING SECTION -->
+  <section class="booking">
+    <h2>Book an Appointment</h2>
+    <form id="bookingForm">
+      <input type="text" id="name" placeholder="Full Name" required>
+      <input type="tel" id="phone" placeholder="Phone Number" required>
+      <select id="service" required>
+        <option value="">Select Service</option>
+        <option value="Haircut">Haircut</option>
+        <option value="Manicure">Manicure</option>
+        <option value="Facial">Facial</option>
+        <option value="Hair Coloring">Hair Coloring</option>
+      </select>
+      <input type="date" id="date" required>
+      <button type="submit" class="btn">Book Appointment</button>
+    </form>
+
+    <!-- BOOKINGS LIST -->
+    <div id="bookingItems">
+      <h3>Your Appointments</h3>
+      <ul></ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Glamour Touch Salon | Designed with 💖 by Nombulelo Olifant</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
+   
+
